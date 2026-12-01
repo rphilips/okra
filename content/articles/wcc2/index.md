@@ -28,3 +28,17 @@ Uitdager grootmeester Javokhir Sindarov is op een 3-2 voorsprong gekomen tegen w
 
 </div>
 
+**6e partij: opnieuw winst voor Sindarov**
+
+Uitdager en grootmeester Javokhir Sindarov heeft een voorsprong van twee punten genomen (4-2) op wereldkampioen Gukesh Dommaraju, nadat hij maandag de zesde partij van het Salesforce FIDE-wereldkampioenschap 2026 met de zwarte stukken wist te winnen. Direct na de opening voerde Sindarov een spectaculair kwaliteitsoffer uit om een ​​aanval op te zetten; de partij duurde uiteindelijk slechts 25 zetten.
+
+<!--
+.diagram fen:r1bq2k1/pp2p1bp/1nn3p1/3p4/8/2N1BrQ1/PPP2PPP/2KR1B1R w - - 0 14; redarrow:f6f3
+-->
+<div style='cursor:pointer' onclick='navigator.clipboard.writeText("r1bq2k1/pp2p1bp/1nn3p1/3p4/8/2N1BrQ1/PPP2PPP/2KR1B1R w - - 0 14"); return false'>
+
+![](27bece564818324741936f3bb1ef11c3.svg)
+
+</div>
+
+

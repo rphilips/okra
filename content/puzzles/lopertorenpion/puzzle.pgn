@@ -1,0 +1,13 @@
+[Event "?"]
+[Site "?"]
+[Date "2026.12.01"]
+[Round "?"]
+[White "White"]
+[Black "Black"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/1b2kP2/7R/8/8/8/8/5K2 w - - 0 1"]
+
+1.Rd6 Bh1 2.Kg1 Be4 3.Re6+ Kxe6 4.f8=Q 1-0
+
+
