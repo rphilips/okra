@@ -12,9 +12,30 @@
 			<copyright>OKRA Eke</copyright>
 		
 		
-			<lastBuildDate>Mon, 30 Nov 2026 10:38:44 +0100</lastBuildDate>
+			<lastBuildDate>Tue, 08 Dec 2026 13:07:12 +0100</lastBuildDate>
 		
 			<atom:link href="https://rphilips.github.io/okra/articles/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>De mechanische Turk</title>
+				<link>https://rphilips.github.io/okra/articles/turk/</link>
+				<pubDate>Tue, 08 Dec 2026 13:07:12 +0100</pubDate>
+				<guid>https://rphilips.github.io/okra/articles/turk/</guid>
+				<description>&lt;!--&#xA;.image cheat.jpg&#xA;--&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://rphilips.github.io/okra/articles/turk/cheat.jpg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;In 1836 ontmaskerde &lt;a href=&#34;https://nl.wikipedia.org/wiki/Edgar_Allan_Poe&#34;&gt;Edgar Allan Poe&lt;/a&gt; in het essay Maelzel’s Chess Player de Mechanische Turk als een slimme truc met een verborgen menselijke speler in plaats van een echte denkende machine.&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;Wat was de Mechanische Turk?&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Ontwerp: Rond 1769–1770 gebouwd door Wolfgang von Kempelen en later wereldberoemd gemaakt door Johann Nepomuk Maelzel. Het was een pop in Ottomaanse kleding met tulband achter een grote houten kast met een schaakbord.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;De illusie: Bij shows opende Maelzel deurtjes om tandwielen en mechaniek te tonen, waardoor het leek alsof de machine zelfstandig schaakte. Zelfs bekende namen als Napoleon Bonaparte en Benjamin Franklin namen het ertegen op.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;De echte oplossing: In de kast zat een sterke schaker verborgen (onder anderen William Schlumberger) die via een schuifsysteem en magneten/mechaniek wist wat er op het bord gebeurde en de stukken liet bewegen.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>The 7 Levels of Online Chess Cheaters</title>
+				<link>https://rphilips.github.io/okra/articles/cheaters/</link>
+				<pubDate>Tue, 08 Dec 2026 12:51:41 +0100</pubDate>
+				<guid>https://rphilips.github.io/okra/articles/cheaters/</guid>
+				<description>&lt;!--&#xA;.image image.jpg&#xA;--&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://rphilips.github.io/okra/articles/cheaters/image.jpg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;Dit is een screenshot van een virale video over een maker (op social media bekend als @sourgrape02) die slimme brillen van Ray-Ban Meta gebruikte om bij een potje schaak in het park valse bescheidenheid te veinzen en de beste zetten te krijgen.&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Hoe het werkte: Volgens berichten over het filmpje werd het schaakbord via een livestream of videobelverbinding naar een MacBook gestuurd. Daar analyseerde software (zoals een AI-model en een schaakengine zoals Stockfish) de stelling en berekende de sterkste zet, die vervolgens via audio in de bril werd doorgegeven.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;De opzet: De maker deed in het park alsof hij nauwelijks kon schaken en speelde tegen nietsvermoedende tegenstanders.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Aandachtspunt bij de tekst in de afbeelding: In de screenshot staat dat de bril is &amp;ldquo;gejailbreaked&amp;rdquo; en de zetten automatisch in beeld toont. In de verslaggeving rond de video gaat het echter om een externe setup met een laptop en audiosturing in plaats van een ingebouwd scherm op de bril.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;</description>
+			</item>
+			<item>
+				<title>Wereldkampioenschap 2026: 3e rustdag</title>
+				<link>https://rphilips.github.io/okra/articles/wc20263/</link>
+				<pubDate>Tue, 08 Dec 2026 12:21:16 +0100</pubDate>
+				<guid>https://rphilips.github.io/okra/articles/wc20263/</guid>
+				<description>&lt;p&gt;Deze periode wordt gekenmerkt door twee elementen:&lt;/p&gt;&#xA;&lt;ul&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Guskesh gaat voluit en neemt risico&amp;rsquo;s&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;li&gt;&#xA;&lt;p&gt;Sindarov heeft last van de zenuwen: gedurende verschillende momenten kon hij de partij beslissend naar zich toe trekken maar liet dit na.&lt;/p&gt;&#xA;&lt;/li&gt;&#xA;&lt;/ul&gt;&#xA;&lt;p&gt;(Overgenomen uit chess.com)&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;7e partij: gelijkspel&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;!--&#xA;.diagram fen:5n2/1p3k2/p7/2P2r2/2pR2R1/P7/KPP2p2/6Br w - - 0 42; redarrow:g1f2&#xA;--&gt;&#xA;&lt;div style=&#39;cursor:pointer&#39; onclick=&#39;navigator.clipboard.writeText(&#34;5n2/1p3k2/p7/2P2r2/2pR2R1/P7/KPP2p2/6Br w - - 0 42&#34;); return false&#39;&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://rphilips.github.io/okra/articles/wc20263/5210dd1f958d39426c741a4c2dbdbade.svg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;Grootmeester Javokhir Sindarov behoudt een voorsprong van twee punten op wereldkampioen Gukesh Dommaraju in het Salesforce FIDE World Championship 2026, na een remise in de zevende partij op woensdag. In een Frans-verdediging (ruilvariant) creëerde Gukesh met de zwarte stukken enkele kansen, maar hij wist nooit een objectief voordeel te behalen. Sindarov stelde de remise veilig door zijn loper op te offeren, waarmee hij tevens alle pionnen van zijn tegenstander wist te elimineren.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>Wereldkampioenschap 2026: 2e rustdag</title>
 				<link>https://rphilips.github.io/okra/articles/wcc2/</link>
