@@ -12,9 +12,16 @@
 			<copyright>OKRA Eke</copyright>
 		
 		
-			<lastBuildDate>Tue, 08 Dec 2026 13:07:12 +0100</lastBuildDate>
+			<lastBuildDate>Wed, 09 Dec 2026 10:54:52 +0100</lastBuildDate>
 		
 			<atom:link href="https://rphilips.github.io/okra/articles/index.xml" rel="self" type="application/rss+xml" />
+			<item>
+				<title>Wereldkampioenschap 2026: 4e rustdag</title>
+				<link>https://rphilips.github.io/okra/articles/wc20264/</link>
+				<pubDate>Wed, 09 Dec 2026 10:54:52 +0100</pubDate>
+				<guid>https://rphilips.github.io/okra/articles/wc20264/</guid>
+				<description>&lt;p&gt;(vertaald uit chess.com)&lt;/p&gt;&#xA;&lt;!--&#xA;.image image.png&#xA;--&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://rphilips.github.io/okra/articles/wc20264/image.png&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;p&gt;&lt;strong&gt;10e partij: Sindarov doorstaat bestorming door Gukesh in de tiende partij&lt;/strong&gt;&lt;/p&gt;&#xA;&lt;!--&#xA;.diagram fen:1r3rk1/ppp2ppp/2np1b2/6Nb/q6P/2PBB3/PPP2PPQ/1K1R3R b - - 14 17; redarrow:f3g5&#xA;--&gt;&#xA;&lt;div style=&#39;cursor:pointer&#39; onclick=&#39;navigator.clipboard.writeText(&#34;1r3rk1/ppp2ppp/2np1b2/6Nb/q6P/2PBB3/PPP2PPQ/1K1R3R b - - 14 17&#34;); return false&#39;&gt;&#xA;&lt;p&gt;&lt;img src=&#34;https://rphilips.github.io/okra/articles/wc20264/d454e265bf14d66f952eb2bea81f3d40.svg&#34; alt=&#34;&#34;&gt;&lt;/p&gt;&#xA;&lt;/div&gt;&#xA;&lt;p&gt;Wereldkampioen Gukesh Dommaraju offerde een kwaliteit en stond voor het eerst in de Salesforce FIDE World Championship 2026 objectief gewonnen, maar uitdager GM Javokhir Sindarov vocht in de tiende partij op briljante wijze terug. Uiteindelijk was het zelfs Gukesh die in tijdnood uiterst nauwkeurig moest spelen om een ​​ramp te voorkomen; de partij eindigde na 43 zetten in remise. Sindarov behoudt een voorsprong van twee punten; de stand is 6-4, met nog vier partijen te gaan.&lt;/p&gt;</description>
+			</item>
 			<item>
 				<title>De mechanische Turk</title>
 				<link>https://rphilips.github.io/okra/articles/turk/</link>
