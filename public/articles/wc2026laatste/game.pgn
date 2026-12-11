@@ -1,0 +1,158 @@
+[Event "Salesforce FIDE World Championship 2026"]
+[Site "Chess.com"]
+[Date "2026.12.10"]
+[Round "13"]
+[White "Sindarov, Javokhir"]
+[Black "Gukesh D"]
+[Result "1/2-1/2"]
+[Annotator "Rafael Leitao"]
+[ECO "B22"]
+[WhiteElo "2782"]
+[BlackElo "2710"]
+[PlyCount "137"]
+[GameId "2385814232021679"]
+[EventDate "2026.??.??"]
+[TimeControl "40/7200:1800+30"]
+[Link "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-13"]
+
+{This titanic fight will be talked about for ages. As I analyze right in the
+heat of the moment, my intention is mainly to show the critical moments of the
+game, acknowledging that many ideas are yet to be discovered and there's content
+for many pages of detailed commentary.} 1. e4 c5 2. c3 {The Alapin is a good
+choice if White only wants a draw. Sindarov isn't the first player to choose
+this opening in such a situation. The biggest problem isn't the opening choice,
+but the mentality. Being a dynamic and aggressive player, Sindarov showed during
+the match that his only detectable weakness shows up when he needs to play
+cautiously, since this is not in his nature. This happens in this game: when
+faced with chances to sharpen the play, he chooses modest continuations, ending
+up in an unpleasant position.} 2... Nf6 {This probably gives more winning
+chances than the other main move, 2...d5.} 3. e5 Nd5 4. Nf3 Nc6 5. d4 d6 {A rare
+move order.} (5... cxd4 {is by far the main move.}) 6. Bc4 (6. c4 {This is
+totally critical and the first chance that Sindarov had to create tension in the
+game. We have to be on his side for now—who would go for complications that are
+likely well-known to the opponent when you can play safe and good moves $2} 6...
+Ndb4 $1 {This is much stronger than 6...Nb6.} 7. a3 (7. d5 $2 {allows} 7... Bf5 $1
+({But not} 7... Nxe5 $2 8. Nxe5 dxe5 9. a3 Na6 10. Nc3 g6 11. h4 $5 {with good
+compensation for the sacrificed pawn.}) 8. dxc6 Nc2+ 9. Ke2 Nxa1 {and Black has
+the initiative.}) 7... Qa5 $1 8. Nc3 (8. Bd2 Bf5 $1 9. exd6 exd6 10. Be2 Nc2+ 11.
+Qxc2 Bxc2 12. Bxa5 Nxa5 {Black has a fine position.}) 8... Bf5 $1 9. axb4 Qxa1 10.
+bxc5 {Suddenly the game is incredibly sharp and unclear—not something Sindarov
+wanted.}) (6. Bb5 {was played by Carlsen in a blitz game:} 6... cxd4 7. Nxd4 Bd7
+8. exd6 Nxd4 9. Bxd7+ Qxd7 10. Qxd4 Qxd6 {with a dry position that he later won.
+Carlsen-Firouzja, London SpeedChess final (blitz) 2026.}) (6. exd6 {is
+interesting, because now Black has to play accurately:} 6... cxd4 $1 (6... exd6
+{White has the initiative after 7.Bc4 or 7.Qb3.} 7. Bc4 (7. Qb3) 7... Nb6 8.
+Bb3) 7. dxe7 Bxe7 $1 8. Nxd4 Nxd4 9. Qxd4 O-O 10. Be2 Bf6 11. Qd3 Bg5 $1 12. O-O
+Bxc1 13. Rxc1 Qg5 {with active play in return for the pawn.}) 6... Nb6 7. Bb5
+cxd4 8. cxd4 {The game is back to well-known theoretical paths.} 8... a6 $5 {The
+fourth most popular move.} (8... dxe5 9. Nxe5 Bd7 {leads to many drawish
+lines.}) 9. Bxc6+ bxc6 10. O-O Bg4 11. h3 Bh5 12. Nc3 {Many other moves have
+been tried.} (12. e6 {is a typical sacrifice.} 12... fxe6 {and White has to
+exploit Black's damaged pawn structure and lack of development, though it's not
+easy to do so in the absence of the light-squared bishop.}) (12. g4 Bg6 13. e6 $5
+{another version of the sac and another unclear position.} 13... fxe6) (12. Bf4)
+(12. Qb3 $5) 12... e6 13. Ne4 d5 $6 {A dubious positional decision, releasing the
+tension in the center.} ({Black has a comfortable position after} 13... dxe5
+{but the question is always: is it possible to press for a win $2} 14. dxe5 Qd5 $5
+(14... Qxd1 {is also ok, but the game is too simplified after} 15. Rxd1 Bxf3 16.
+gxf3 Nd5)) 14. Ng3 Bg6 15. Bg5 $1 {A new and strong move.} (15. Be3 Nc4 {was
+played in Panagiotakos-Tsangaropoulos, Athens 2007.}) 15... Qd7 16. Rc1 $6 {White
+misses a good chance to develop the initiative. If Sindarov had to play for a
+win, he would probably have found} (16. Nh4 $1 {which is dangerous for Black.}
+16... c5 $1 {The best way to fight for counterplay.} 17. f4 {Preparing the deadly
+f4-f5.} 17... h6 $1 18. Nxg6 fxg6 19. Bh4 {Black's position is difficult to play
+and Sindarov would be in his element.}) 16... h6 17. Be3 (17. Bf4 {is also
+possible, but Black is OK. The bishop is in the way of the pawn advance f4-f5 in
+some cases.} 17... Be7 (17... Nc4 18. Qe2 (18. b3 $2 {is met by} 18... Nb2 $1 {and
+the knight goes to d3.}) 18... Be7 19. b3 Na3 {with a slight initiative for
+Black.}) 18. Ne1 $1 $12) 17... Nc4 18. Qe2 $6 {Too cautious.} (18. Nh4 $1 {leads to
+insane complications and is the best way for White.} 18... Bh7 (18... Nxb2 {is
+less accurate:} 19. Qb3 Nc4 20. Nxg6 fxg6 21. Qd3 {It's difficult for Black to
+defend the f7-pawn, for instance:} 21... Qf7 (21... Kf7 22. h4 $1 {with the idea
+of Ne2-f4.}) 22. Rxc4 $1 dxc4 23. Qxc4 Qd7 24. Qd3 Kf7 25. Ne2 {with the idea of
+Ne2-f4 and excellent compensation for the exchange.}) 19. Nh5 $5 Nxb2 {Now both
+20.Qg4 and 20.Qb3 are interesting, with a position full of tactical ideas. White
+can play a tactical Bxh6 or attack the pawn on g7, sometimes Black can castle
+queenside, and so on. This position alone could be analyzed for hours.}) 18...
+Be7 19. b3 Nxe3 20. Qxe3 O-O {Black has a comfortable slight advantage with the
+pair of bishops. White is unable to blockade the queenside with a knight on c5,
+though he is about to try it.} 21. Ne2 $1 Rfc8 22. Nf4 Bh7 23. Nd3 Bxd3 $1 {One of
+the advantages of having a bishop against a knight is that it's easier to decide
+when to exchange the minor pieces. The bishop, due to its long range, will have
+more opportunities to capture the knight than the other way round.} 24. Qxd3 c5
+25. dxc5 Bxc5 {Black has a solid passed pawn, a clear plan with a5-a4, and a
+bishop against a knight. Sindarov enters defensive mode.} 26. Rc2 Ba3 {An
+excellent square, taking c1 away from White's rook.} 27. Rxc8+ {At first the
+evaluation bar criticized this move, but I don't think it makes much of a
+difference.} (27. Rd1 Rxc2 28. Qxc2 Rc8 29. Qe2 a5 {Black still keeps the
+pressure.}) 27... Qxc8 28. g4 {The conflict in Sindarov's soul is felt again. To
+defend or to search for active counterplay $2} 28... g6 {Prophylaxis against any
+possible g4-g5 attempts.} (28... Bc1 $5 {is an interesting move to exploit the
+weakened f4-square.}) 29. Re1 a5 30. Kg2 Bf8 {I don't think Black's advantage is
+enough for a win against perfect defense, but it's not easy to play with White.
+This move has the idea of relocating the bishop to g7 at some point, attacking
+the e5-pawn, though it doesn't seem to be the most precise.} (30... Qa6 {Maybe
+Black could try this move to exchange queens and, if White accepts, build the
+pressure with a5-a4, bring the king to the center, and so on. I've seen Carlsen
+win endgames with much less than this.}) 31. Re2 Ra7 32. Rc2 Rc7 33. Rxc7 Qxc7
+{After the exchange of rooks it seems that White's defensive task is easier, but
+it's still not over.} 34. Qb5 Bb4 35. Qe2 Kg7 36. Nd4 g5 {Fixing the pawn
+structure to prevent h4 or f4 by White. I always find these pawn moves
+difficult.} 37. Nb5 Qc6 38. a4 Kg8 39. Qf3 Bf8 {The bishop is back.} 40. Qe3 Bg7
+41. Nd6 $1 {Sindarov likes to play actively and seizes the chance to improve the
+knight.} 41... Qc7 (41... d4+ $2 42. Qf3 {and suddenly White is better. If Black
+captures the pawn on e5, then after} 42... Qxf3+ 43. Kxf3 Bxe5 44. Nc4 Bc7 45.
+Ke4 {everything has gone wrong.}) 42. Qe2 $2 {Preparing counterplay with Qb5-e8,
+but this is unnecessary. Another case of the \"when to play actively\"
+conflict.} (42. Kg1 {I think Sindarov could have simply waited. I don't see a
+good plan for Black to play for a win.}) 42... Qc3 $1 {Now White has to walk a
+tightrope in order to fight for a draw.} 43. Qb5 $1 Qxe5 44. Qe8+ Kh7 45. Qd7 $1
+{This difficult move is forced, but of course Sindarov saw it long ago;
+otherwise his 42.Qe2 makes no sense.} (45. Nxf7 $2 {loses:} 45... Qe4+ 46. Kg1
+(46. Kf1 d4 {preparing d3 and Qh1 mate.}) 46... Bd4 $1 {with a winning attack.})
+45... d4 46. Nxf7 Qe4+ 47. Kg1 d3 48. Nd8 $1 {This is White's idea. The queen and
+knight try to combine for counterplay before Black promotes.} 48... Qe1+ 49. Kg2
+d2 50. Nxe6 Qe4+ $1 51. Kh2 (51. Kg1 $2 {allows} 51... Qxe6 {and Black promotes with
+check.}) 51... Qe5+ 52. Kg2 Qe4+ 53. Kh2 Qe5+ 54. Kg2 d1=Q {I think this
+position in particular is a very complex one, and it's hard to interpret the
+computer's indications without getting immersed in the position. There are a few
+questions here: should White take on d1 immediately or capture on g5 first $2 Does
+it make a difference, or is Black winning in both cases $2 Or maybe it's a draw in
+both cases $2 Honestly, it's very hard to answer those legitimate questions.}
+(54... Qxe6 $2 {allows a draw after} 55. Qxe6 d1=Q 56. Qf5+ {and White can capture
+on a5 after he gets tired of checking.}) 55. Nxg5+ $6 (55. Qxd1 $1 {This is
+considered the best move by my computer, but I believe that capturing on g5 is
+clearly more natural—why not capture another pawn first $2 But things aren't so
+easy.} 55... Qxe6 56. Qd3+ Qg6 {It's an open question whether Black is able to
+win this endgame against best play, though he has excellent practical chances,
+to say the least. White has \"only\" two pawns for the piece, but the problem is
+that Black's king lacks shelter from the checks.}) 55... hxg5 56. Qxd1 {A key
+moment in the match.} 56... Qe4+ $2 (56... Bf8 $3 {The computer is apparently able
+to demonstrate a win for Black in this position. He has time to organize an
+attack with queen and bishop, while the king remains relatively hidden from the
+checks. Let's see a sample line:} 57. Qd3+ Kg7 58. Qd7+ Kh6 59. Qc6+ Bd6 60. Kf1
+Kg7 61. Qb7+ Qe7 {White cannot exchange queens, so the game goes on and my
+machine evaluation is going up (close to -4 already). It's still not so clear to
+me what the winning method is, but it's very good news for Black that White
+cannot exchange queens. I suppose he will improve the queen and bishop and try
+to go ahead with the king at the right moment. Despite the -4.2 evaluation (it
+has improved since I started typing), I still think White has drawing chances in
+a practical game.}) 57. f3 $1 {Sindarov will now be able to demonstrate a draw
+with a series of amazing forced moves.} 57... Qd4 58. Qc2+ Kh6 (58... Kg8
+{White's main idea is to play h3-h4, not allowing Black to stabilize the
+position.} 59. h4 $3 gxh4 60. Kh3 {Combining ideas of perpetual check with the
+attack on the h4-pawn.}) 59. h4 $3 {Absolutely forced. Sindarov is a calculating
+machine; he must receive the highest of praise for his defense. If White isn't
+in time for this pawn break, Black can consolidate and even exchange queens with
+a move like Qb2, since White's pawn breaks are blocked.} 59... gxh4 60. Qc1+ Kh7
+(60... Kg6 {doesn't change the evaluation:} 61. Qc2+ Kf7 62. Qc7+ Kg8 63. Qxa5
+{If Black cannot deliver mate (which is the case), White has nothing to fear
+after capturing the a5-pawn.}) 61. Qg5 Bf6 62. Qxa5 Be5 63. Qe1 $1 {The queen
+returns after fulfilling her task. If White exchanges queens it's an immediate
+draw.} 63... Qb2+ 64. Kf1 Qh2 65. Qe4+ Kg7 66. f4 $1 {There are other ways to
+draw, but this is the cleanest, clinching the match.} 66... Qh3+ (66... Bxf4 67.
+Qe7+ {with perpetual check.}) (66... Qxf4+ {leads to a theoretical draw, since
+the promoting square is of a different color from the bishop's diagonal.}) 67.
+Kf2 Qg3+ 68. Kf1 Qh3+ 69. Kf2 {Congratulations to Sindarov, the new World
+Champion, and also to Gukesh for putting up an amazing fight. This was a very
+high-quality duel.} 1/2-1/2
