@@ -1,0 +1,80 @@
+[Event "Bled"]
+[Site "Bled"]
+[Date "1961.09.10"]
+[Round "6"]
+[White "Fischer, Robert James"]
+[Black "Geller, Efim P"]
+[Result "1-0"]
+[ECO "C72"]
+[Plycount "43"]
+[Eventdate "1961.09.03"]
+[Eventtype "tourn"]
+[Eventrounds "19"]
+[Eventcountry "YUG"]
+[Source "ChessBase"]
+[Sourcedate "1999.07.01"]
+[Link "https://www.chess.com/blog/NimzoRoy/fischer---geller-bled-1961-hoist-with-his-own-petard"]
+
+{SOURCES: \"My 60 Memorable Games\" by Bobby Fischer (F) pp 182-6, inc all
+unattributed analysis/commentary; ChessBase 9 editorial annotations (RR), MCO-15
+by GM Nick de Firmian pp 62-3 and me (NR)} 1. e4 e5 2. Nf3 Nc6 3. Bb5 a6 {3...d6 $12 Old Steinitz Defense} 4. Ba4 d6 {The Modern Steinitz Defense (NR)} 5. O-O {At
+the time (1961) this was considered inferior because it allows the pin 5...Bg4.
+5.Bc6+ or 5.c3 were more standard. The text is more non-committal. White can
+deploy his forces to greater effect after he gets a look at Black's reply.} 5...
+Bg4 {This aggressive sally weakens Black's Q-side.} 6. h3 $1 {It's important to
+kick immediately, otherwise after ...Qf6 followed by ...Bf3 White's pawn
+formation could be smashed.} 6... Bh5 {As a result of this game 6...h5 became
+fashionable. I intended} (6... h5 7. d4 b5 8. Bb3 Nxd4 $2 {Better is 8...Qf6}
+(8... Bxf3 9. Qxf3 Qf6 10. Qc3 Nge7 11. dxe5 dxe5 12. Be3 g5 13. a4 {+/-
+Nikolaevsky - Shiyanovsky, USSR 1962 - MCO  $146 [c]}) 9. hxg4 Nxb3 (9... hxg4 10.
+Ng5 {(F)} 10... Nh6 11. Bd5 c6 12. c3 cxd5 13. cxd4 Be7 14. Qd2 $1 {de Firmian -
+Timman, Reykjavik 2000 - MCO  $146 [d]}) 10. axb3 hxg4 11. Ng5 Qd7 12. c4 Rb8 13.
+Rxa6 f6 14. Nc3 fxg5 15. Nxb5 Nf6 16. Ra7 Rc8 17. Re1 Qf7 18. Be3 Qh5 19. Kf1
+{+/- though the position is very messy in Smirnov - Yandimirov, ECU Club 2006 -
+MCO  $146 [e]}) (6... h5 7. c4 $5 b5 8. cxb5 Nd4 9. bxa6+ c6 10. Nxd4 $1 Bxd1 11.
+Bxc6+ Ke7 12. Nf5+ Kf6 13. Bxa8 Qxa8 14. Rxd1 Qxe4 15. Nc3 Qa8 16. Ne3 Qxa6 17.
+d4 Kg6 18. b4 {White's passed Q-side pawns should win: Grabczerski - Brzuska
+Warsaw 1961}) (6... h5 7. c4 $5 Qf6 ({Avoiding the piece sac with} 7... Bd7 8. d4
+{gives White a superior variation of the Duras Attack}) 8. Qb3 $1 O-O-O 9. Bxc6
+bxc6 10. hxg4 hxg4 11. Nh2 d5 $1 {is dangerous  - Zhuravlev (Nikolay, a FIDE
+Master from Latvia - NR)} (11... Qh4 12. Qg3)) 7. c3 Qf6 $2 {Geller looked quite
+happy after his novelty, but sounder is 7...Nf6 8.d4 Nd7 bolstering the center
+(F) 8...b5 9.Bb3+= MCO  $146 [a]} 8. g4 $1 {I realized the danger in weakening my
+K-side, but felt that I could capitalize on Black's lack of development (the
+traffic jam on his K-side) before he could get to my King} 8... Bg6 9. d4 $1 {It's
+worth a pawn to open up the game} 9... Bxe4 {What else $2 The threat was 10.Bg5
+followed by d5 winning a piece. He still looked happy.} 10. Nbd2 {with a
+terrific initiative for the pawn - MCO  $146 [a]} 10... Bg6 (10... Bxf3 11. Nxf3 e4
+12. Re1 d5 13. Bg5 {13...Qe6 14.c4 $1 is the bone-crusher} 13... Qd6 (13... Qg6
+14. Qb3 $1 b5 15. Qxd5 bxa4 16. Ne5 Qe6 17. Qxe6+ fxe6 18. Nxc6 {and wins}) 14.
+c4 $1 dxc4 ({IF} 14... f6 15. cxd5 Qxd5 16. Bb3) 15. d5 $1 b5 16. dxc6 bxa4 17.
+Rxe4+ Ne7 18. Bxe7 Bxe7 19. Qe2 {and wins}) ({An attempt was made to
+rehabilitate Geller's line in Smyslov - Medina Tel Aviv 1964:} 10... Bd3 11.
+Bxc6+ bxc6 12. Re1 {but} 12... O-O-O 13. Re3 $1 {was very strong}) 11. Bxc6+
+{Trading old advantages for new. Now Black's Q-side pawns are a shambles and his
+King can expect no shelter there.} 11... bxc6 12. dxe5 ({A few weeks later it
+dawned on me that 12.Qa4 would have been a tremendous shot} 12. Qa4 Ne7
+{apparently forced} 13. dxe5 dxe5 14. Re1 e4 15. Nxe4 Qxf3 16. Qxc6+ $1 Nxc6 17.
+Nf6+ Kd8 18. Re8# {I was kicking myself for not have played this line but then
+discovered that after}) (12. Qa4 Kd7 $1 13. dxe5 dxe5 14. Nc4 Bd6 {White has no
+immediate way to exploit the exposed King}) 12... dxe5 13. Nxe5 $1 Bd6 ({IF} 13...
+O-O-O 14. Qe2 Kb7 15. Nb3 {and Na5+ is murderous}) 14. Nxg6 $1 {A little surprise,
+permitting him to open the h-file. IF 15.Nc6 $2 h5} ({RR} 14. Ndf3 {I was going to
+delete this \"editorial annotation\" which is obviously inferior to Fischer's
+14th move, but decided to leave it as a legacy to Fischer's  refutation - which
+White unfortunately failed to utilize 48 yrs later (NR)} 14... O-O-O 15. Qe2
+Bxe5 16. Nxe5 Kb7 17. f4 Ne7 18. f5 Nxf5 19. gxf5 Bxf5 20. Rf4 Rd5 21. Ng4 Qg6
+22. Kh2 Qd6 23. Kg2 g5 24. Rb4+ Ka7 25. Be3+ c5 26. Nf2 Ka8 27. c4 cxb4 28. cxd5
+Qxd5+ {Dur&aacute;n Vallverd&uacute;,J (2054)-Carrettoni,A (2209)/ICCF 2009/1-0
+(70)}) 14... Qxg6 {Geller took a half hour here and stopped looking happy. He
+rejected} (14... hxg6 15. Ne4 Qh4 16. Nxd6+ cxd6 17. Qxd6 Qxh3 $4 18. Re1+ Ne7
+19. Qxe7#) 15. Re1+ Kf8 {Another difficult decision} (15... Ne7 16. Nc4 O-O-O
+17. Qa4 {White's attack comes first.}) 16. Nc4 h5 {Still hoping to rise from the
+ashes and fan his attack} 17. Nxd6 {Best was 17...Qd6} 17... cxd6 18. Bf4 d5 $2
+{Loses outright. In the post-mortem Tal tried to hold the game with 18...Rd8:}
+(18... Rd8 19. Qe2 hxg4 20. hxg4 {Black is in virtual zugzwang. IF} 20... Qh7 $2
+21. Bxd6+ Rxd6 22. Qe8#) 19. Qb3 hxg4 {Geller spent 40 minutes on this move.}
+(19... Ne7 20. Rxe7 $1 Kxe7 21. Qb7+ {wins}) (19... Nf6 20. Qb7 Re8 21. Rxe8+ Nxe8
+22. Re1 Qf6 23. Qc8 {\"etc\"}) 20. Qb7 $1 {Stronger than 20.Qb4+} (20. Qb4+ Ne7
+21. Qxe7+ Kg8 22. h4) 20... gxh3+ 21. Bg3 Rd8 22. Qb4+ {RESIGNS - He must now
+lose both a Kt AND a Rook.} 1-0

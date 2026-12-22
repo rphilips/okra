@@ -1,0 +1,19 @@
+[Event "?"]
+[Site "?"]
+[Date "????.??.??"]
+[Round "?"]
+[White "?"]
+[Black "?"]
+[Result "1-0"]
+[SetUp "1"]
+[FEN "8/8/2r3pP/6P1/8/K7/7k/3B4 w - - 0 1"]
+
+1.Bh5 Rc5 2.h7 Rxg5 3.Bf3 Kg3 4.h8=Q Kxf3 5.Qf6+ Kg4 6.Kb4 Kh5 7.Qh8+ Kg4 8.Qe8
+Kg3 9.Qe3+ Kg4 10.Qe6+ Kf3 11.Qf6+ Kg4 12.Kc4 Kh5 13.Qf3+ Kh4 14.Qf8 Kg4 15.Qg7
+Kg3 16.Kd4 Kg2 17.Qb7+ Kf2 18.Qb2+ Kg3 19.Qc1 Rg4+ 20.Ke3 Kh2 21.Qd2+ Kg3 22.
+Qf2+ Kh3 23.Kf3 Rg5 24.Qf1+ Kh2 25.Qe1 Rg2 26.Kf4 g5+ 27.Kf3 g4+ 28.Kf4 Kh3 29.
+Qh1+ Rh2 30.Qf1+ Rg2 31.Qd3+ Kh2 32.Qb1 g3 33.Kf3 Rf2+ 34.Kg4 g2 35.Qb8+ Kh1
+36.Qh8+ Kg1 37.Kg3 Ra2 38.Qf8 Re2 39.Qc5+ Kf1 40.Qc1+ Re1 41.Qf4+ Kg1 42.Qf2+
+Kh1 43.Qxe1+ 1-0
+
+
